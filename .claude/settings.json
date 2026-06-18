@@ -1,0 +1,60 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p c:/Users/Alex/GitHub/directus/frontend/src/app/api/versions/[id]/promote)",
+      "Bash(mkdir -p c:/Users/Alex/GitHub/directus/frontend/src/app/api/items/[collection]/batch)",
+      "Bash(mkdir -p c:/Users/Alex/GitHub/directus/frontend/src/app/api/policies/[id])",
+      "Bash(curl -s http://localhost:8055/collections -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImE3MmZiZGVlLWE2NjYtNDQ4Zi1hODZhLWEyNDE0NjZiMjE1NSIsInJvbGUiOiI1NGUyYmMxYi0yZjg2LTRjZmItODVkNi1kMzc1ODRmNTFiOTEiLCJhcHBfYWNjZXNzIjp0cnVlLCJhZG1pbl9hY2Nlc3MiOnRydWUsImlhdCI6MTc3OTA2MjkwMCwiZXhwIjoxNzc5MDYzODAwLCJpc3MiOiJkaXJlY3R1cyJ9.OvNqNVYV5FNyNHOBYJt_kX91_YifyyMQ2A0_-NqnnsE')",
+      "Bash(python -c \"import sys,json; data=json.load\\(sys.stdin\\); [print\\(c['collection']\\) for c in data['data'] if not c['collection'].startswith\\('directus_'\\)]\")",
+      "Bash(curl -s -X POST http://localhost:8055/items/vendas -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImE3MmZiZGVlLWE2NjYtNDQ4Zi1hODZhLWEyNDE0NjZiMjE1NSIsInJvbGUiOiI1NGUyYmMxYi0yZjg2LTRjZmItODVkNi1kMzc1ODRmNTFiOTEiLCJhcHBfYWNjZXNzIjp0cnVlLCJhZG1pbl9hY2Nlc3MiOnRydWUsImlhdCI6MTc3OTA2MzA2MiwiZXhwIjoxNzc5MDYzOTYyLCJpc3MiOiJkaXJlY3R1cyJ9.1MIeQ-rRQyFOUS4F4TBV7qhijU3EDUIFYdbGDVQ5OAk' -H 'Content-Type: application/json' -d '[ *)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'{len\\(d.get\\(\\\\\"data\\\\\",[]\\)\\)} vendas criadas'\\)\")",
+      "Bash(curl -s http://localhost:3001/api/items/clientes)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'data: {len\\(d.get\\(\\\\\"data\\\\\",[]\\)\\)} items, meta: {d.get\\(\\\\\"meta\\\\\",{}\\)}'\\)\")",
+      "Bash(curl -s -X POST http://localhost:8055/auth/login -H 'Content-Type: application/json' -d '{\\\\\"email\\\\\":\\\\\"admin@example.com\\\\\",\\\\\"password\\\\\":\\\\\"admin123\\\\\"}')",
+      "Bash(curl -s \"http://localhost:8055/items/clientes?limit=3\" -H \"Authorization: Bearer $\\(curl -s -X POST http://localhost:8055/auth/login -H 'Content-Type: application/json' -d '{\\\\\"email\\\\\":\\\\\"admin@example.com\\\\\",\\\\\"password\\\\\":\\\\\"admin123\\\\\"}')",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'Total items: {len\\(d.get\\(\\\\\"data\\\\\",[]\\)\\)}'\\)\")",
+      "Bash(curl -s -X POST http://localhost:8055/auth/login -H \"Content-Type: application/json\" -d '{\"email\":\"admin@example.com\",\"password\":\"admin123\"}')",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'items: {len\\(d.get\\(\\\\\"data\\\\\",[]\\)\\)}, meta: {d.get\\(\\\\\"meta\\\\\",{}\\)}'\\)\")",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); items=d.get\\('data',[]\\); print\\(f'{len\\(items\\)} items'\\); [print\\(f'  pet: {i.get\\(\\\\\"pet_id\\\\\"\\)}, servico: {i.get\\(\\\\\"servico_id\\\\\"\\)}'\\) for i in items[:3]]\")",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d\\)\")",
+      "Bash(python -c ' *)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(rm -rf .next)",
+      "Bash(curl -s -c /tmp/cookies.txt -X POST http://localhost:3001/api/auth/login -H \"Content-Type: application/json\" -d '{\"email\":\"admin@example.com\",\"password\":\"admin123\"}')",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('Login:', 'OK' if 'error' not in d else d\\)\")",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('Login:', 'OK' if 'error' not in d else d['error']\\)\")",
+      "Bash(curl -s -X POST http://localhost:3001/api/auth/login -H \"Content-Type: application/json\" -d \"{\\\\\"email\\\\\":\\\\\"admin@example.com\\\\\",\\\\\"password\\\\\":\\\\\"admin123\\\\\"}\")",
+      "Bash(netstat -ano)",
+      "Bash(curl -s http://localhost:8055/auth/login -H \"Content-Type: application/json\" -d '{\"email\":\"admin@example.com\",\"password\":\"admin123\"}')",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d['data']['access_token']\\)\")",
+      "Bash(curl -s http://localhost:8055/collections -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImE3MmZiZGVlLWE2NjYtNDQ4Zi1hODZhLWEyNDE0NjZiMjE1NSIsInJvbGUiOiI1NGUyYmMxYi0yZjg2LTRjZmItODVkNi1kMzc1ODRmNTFiOTEiLCJhcHBfYWNjZXNzIjp0cnVlLCJhZG1pbl9hY2Nlc3MiOnRydWUsImlhdCI6MTc3OTA2NTg4MywiZXhwIjoxNzc5MDY2NzgzLCJpc3MiOiJkaXJlY3R1cyJ9.pQ5Ork_yHh3mBS9cRq_8TvSAW60qhqCzbKxWIBoaX9I')",
+      "Bash(python -c \"import sys,json; data=json.load\\(sys.stdin\\)['data']; [print\\(c['collection']\\) for c in data if not c['collection'].startswith\\('directus_'\\)]\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\Alex\\GitHub\\directus\\frontend\\src\\app\\api\\versions\\[id]",
+      "c:\\Users\\Alex\\GitHub\\directus\\frontend\\src\\app\\api\\items\\[collection]",
+      "c:\\Users\\Alex\\GitHub\\directus\\frontend\\src\\app\\api\\policies"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/prettier.mjs"
+          },
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/eslint.mjs"
+          },
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/stylelint.mjs"
+          }
+        ]
+      }
+    ]
+  }
+}

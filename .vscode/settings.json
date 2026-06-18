@@ -1,0 +1,9 @@
+{
+	"scssFormatter.singleQuote": true,
+	"stylelint.validate": ["css", "scss", "vue"],
+	"editor.codeActionsOnSave": {
+		"source.organizeImports": "never",
+		"source.fixAll.eslint": "explicit"
+	},
+	"gitflow.disableOnRepo": true
+}
